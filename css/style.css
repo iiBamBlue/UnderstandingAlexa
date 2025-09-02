@@ -1,0 +1,269 @@
+/* Main styles for AI Domain Integration presentation */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    overflow-x: hidden;
+}
+
+.presentation-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.slide {
+    min-height: 100vh;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.slide:nth-child(even) {
+    background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+.slide:nth-child(odd) {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+h1 {
+    font-size: 3.5em;
+    /* Utility classes for spacing and max-widths */
+    .mt-60 {
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    .maxw-800 {
+    background: linear-gradient(45deg, #fff, #e0e0e0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    .maxw-900 {
+}
+
+h2 {
+    font-size: 2.5em;
+    .maxw-1000 {
+    margin-bottom: 40px;
+    color: #ffd700;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+    .future-title {
+
+h3 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: #87ceeb;
+}
+
+p, li {
+    font-size: 1.3em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 900px;
+    text-shadow: 1px 1px 1px rgba(0,0,0,0.2);
+}
+
+ul {
+    text-align: left;
+    margin: 20px 0;
+}
+
+li {
+    margin-bottom: 15px;
+    padding-left: 10px;
+}
+
+.domain-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.domain-card {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.domain-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+.domain-icon {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.challenge-item {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+    border-left: 5px solid #ffd700;
+}
+
+.navigation {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.nav-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.1em;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+
+.slide-counter {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+    border-radius: 25px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+}
+
+.subtitle {
+    font-size: 1.5em;
+    color: #e0e0e0;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.highlight {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.slide.active * {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.integration-flow {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    margin: 40px auto;
+}
+
+.flow-step {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 20px;
+    width: 120px;
+    height: 100px;
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 0.85em;
+.mt-60 {
+    margin-top: 60px;
+}
+.maxw-800 {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.maxw-900 {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.maxw-1000 {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.future-title {
+    color: #ffd700;
+    margin-top: 40px;
+}
+}
+
+/* Perception - Top */
+.flow-step:nth-child(1) {
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Language - Top Right */
+.flow-step:nth-child(2) {
+    top: 100px;
+    right: 0;
+}
+
+/* Reasoning - Bottom Right */
+.flow-step:nth-child(3) {
+    bottom: 100px;
+    right: 0;
+}
+
+/* Robotics - Bottom */
+.flow-step:nth-child(4) {
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Learning - Bottom Left */
+.flow-step:nth-child(5) {
+    bottom: 100px;
+    left: 0;
+}
